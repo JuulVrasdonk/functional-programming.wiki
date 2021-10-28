@@ -1,4 +1,4 @@
-## Dag 1
+## Maandag 25 Oktober🌧☔️
 
 Op de eerste dag ging het vooral over het opzetten van mijn werkomgeving. 
 Omdat ik Blok Tech niet heb gevolgd had ik de nodige moeite met het gebruiken van GIT. 
