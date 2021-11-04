@@ -28,11 +28,13 @@ country: "Papua New Guin"
 iata: "JAQ"
 publicName: {dutch: 'Jacquinot Bay', english: 'Jacquinot Bay'}
 ```
-In dit voorbeeld is te zien dat city null is. Ook word het land een IATA-code en de publicName meegegeven. Omdat veel steden als null werden aangegeven door de API wilde ik een tweede API gebruiken die de coördinaten kon geven van de publicName. Ik kwam erachter dat ik hier een geocoder API voor moest gebruiken. In eerste intantie wilde ik de geocoder API van Google gebruiken, deze bleek alleen betaald te zijn. Daarna vond ik een gratis geocoder genaamd, [LocationIQ](https://locationiq.com). Ik wilde deze API in een andere js module in laden en de array van publicNames (```
+In dit voorbeeld is te zien dat city null is. Ook word het land een IATA-code en de publicName meegegeven. Omdat veel steden als null werden aangegeven door de API wilde ik een tweede API gebruiken die de coördinaten kon geven van de publicName. Ik kwam erachter dat ik hier een geocoder API voor moest gebruiken. In eerste intantie wilde ik de geocoder API van Google gebruiken, deze bleek alleen betaald te zijn. Daarna vond ik een gratis geocoder genaamd, [LocationIQ](https://locationiq.com). Ik wilde deze API in een andere js module in laden en de array van publicNames (
+```
 destinations.map(singleData => {
     const publicName = singleData.publicName.english
     publicNameArray.push(publicName)  
   });
-```) daar gebruiken om de locatie te vinden. Dit werkte, ik kon de publicName in de URL zetten om vervolgens de locatie te loggen in de console. Het probleem was alleen dat de publicName meerder zoekresultaten gaf in de console. Ik wist dus niet welk zoekresultaat de juiste was. 
+```
+) daar gebruiken om de locatie te vinden. Dit werkte, ik kon de publicName in de URL zetten om vervolgens de locatie te loggen in de console. Het probleem was alleen dat de publicName meerder zoekresultaten gaf in de console. Ik wist dus niet welk zoekresultaat de juiste was. 
 
 Met dit probleem stopte ik voor vandaag. Ik heb vandaag een mooie inhaalslag gemaakt. Ik weet alleen niet zo goed hoe ik mijn data nog schoner kan maken. Aangezien de data al best schoon is. Ik weet wel dat ik de locatie van de vliegvelden wil hebben. Ik weet alleen niet hoe ik deze ga krijgen. Daar ga ik morgen naar kijken. 
