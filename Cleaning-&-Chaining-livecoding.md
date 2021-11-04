@@ -1,3 +1,5 @@
+## Donderdag 🌤☀️
+
 Gister was ik flink aan het struggle met het selecteren van mijn values. Ook wiste ik niet goed wat ```.map``` was. Gister avond besloot ik een uitleg filmpje op je Youtube te kijken. In dit filmpje werden ```.forEach``` en ```.map``` met elkaar vergeleken. Er werd verteld dat ```.forEach``` over de array zelf heen loopt terwijl ```.map``` een nieuwe array maakt. Door dit filmpje begreep ik de werking van ```.map``` wel, ik wist alleen nog niet waar ik dit moest gebruiken in mijn code. 
 ***
 ### Live coding session: Cleaning & Chaining
